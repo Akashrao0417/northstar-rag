@@ -1,0 +1,191 @@
+[
+  {
+    "question": "How much credit does a Silver customer get for an SLA breach?",
+    "expected_source": "SOP-RF_refund.pdf",
+    "must_include": [
+      "15%"
+    ],
+    "retrieved": [
+      "SOP-RF_refund.pdf",
+      "SOP-RF_refund.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "A Silver customer receives a 15% credit of the job fee for an SLA breach [SOP-RF_refund.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "When does a job count as delayed?",
+    "expected_source": "SOP-LD_late_delivery.pdf",
+    "must_include": [
+      "arrival window"
+    ],
+    "retrieved": [
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "A job is DELAYED when it is not completed by the end of its 2-hour arrival window [SOP-LD_late_delivery.pdf p.1]. Cancelled jobs are never counted as delayed [SOP-LD_late_delivery.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "Who has to approve a full refund?",
+    "expected_source": "SOP-RF_refund.pdf",
+    "must_include": [
+      "manager"
+    ],
+    "retrieved": [
+      "SOP-RF_refund.pdf",
+      "SOP-RF_refund.pdf",
+      "SOP-RF_refund.pdf",
+      "SOP-RA_reassignment.pdf"
+    ],
+    "answer": "A full refund needs shift manager approval. SOP-RF \u00a74 states that \"all full refunds need shift manager approval\" [SOP-RF_refund.pdf p.1]. SOP-RF \u00a73 also says \"Full refunds require a manager\" [SOP-RF_refund.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "How many times can a job be reassigned before the shift manager has to step in?",
+    "expected_source": "SOP-RA_reassignment.pdf",
+    "must_include": [
+      "twice|two|2 times|third"
+    ],
+    "retrieved": [
+      "SOP-RA_reassignment.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-RA_reassignment.pdf",
+      "SOP-RA_reassignment.pdf"
+    ],
+    "answer": "A job can be reassigned at most twice. A third change requires the shift manager [SOP-RA_reassignment.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "What should a technician do if there's lightning?",
+    "expected_source": "SOP-SC_safety_check.pdf",
+    "must_include": [
+      "vehicle"
+    ],
+    "retrieved": [
+      "SOP-SC_safety_check.pdf",
+      "SOP-SC_safety_check.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "During lightning, outdoor work stops. The technician waits in the vehicle and reports a Weather ticket [SOP-SC_safety_check.pdf p.1]. Dispatch delays the job rather than pressuring the technician to continue [SOP-SC_safety_check.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "What has to be included in a customer update message?",
+    "expected_source": "SOP-CU_customer_update.pdf",
+    "must_include": [
+      "job id",
+      "eta"
+    ],
+    "retrieved": [
+      "SOP-CU_customer_update.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "Every customer update must include the job ID, an apology if we are late, the reason in plain words, the new ETA as a time window, and the technician's first name [SOP-CU_customer_update.pdf p.1]. Do not share the technician's phone number or blame the technician [SOP-CU_customer_update.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "How quickly must a delayed job get a customer update?",
+    "expected_source": "SOP-LD_late_delivery.pdf",
+    "must_include": [
+      "15 minutes"
+    ],
+    "retrieved": [
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "Every delayed job must receive a customer update within 15 minutes of becoming delayed, following SOP-CU [SOP-LD_late_delivery.pdf p.1]. For delayed Gold customers, contact cannot go more than 30 minutes without an update [SOP-LD_late_delivery.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "Can a technician move their job to another technician themselves?",
+    "expected_source": "SOP-RA_reassignment.pdf",
+    "must_include": [
+      "ticket"
+    ],
+    "retrieved": [
+      "SOP-RA_reassignment.pdf",
+      "SOP-RA_reassignment.pdf",
+      "SOP-RA_reassignment.pdf",
+      "SOP-RA_reassignment.pdf"
+    ],
+    "answer": "No. Technicians may only request a reassignment by creating a ticket on their job; they may not move jobs themselves [SOP-RA_reassignment.pdf p.1]. Only dispatchers and managers may reassign jobs [SOP-RA_reassignment.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "How long does Finance take to process a refund to a card?",
+    "expected_source": "SOP-RF_refund.pdf",
+    "must_include": [
+      "5 business days|five business days"
+    ],
+    "retrieved": [
+      "SOP-RF_refund.pdf",
+      "SOP-RF_refund.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-RF_refund.pdf"
+    ],
+    "answer": "Finance processes refunds to card within 5 business days. [SOP-RF_refund.pdf p.1]",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "When should late jobs be escalated to the shift manager?",
+    "expected_source": "SOP-LD_late_delivery.pdf",
+    "must_include": [
+      "3 or more|three or more"
+    ],
+    "retrieved": [
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf",
+      "SOP-LD_late_delivery.pdf"
+    ],
+    "answer": "Escalate to the shift manager when a Gold job is in SLA breach, when 3 or more jobs in one city are delayed at the same time, or when a job is more than 4 hours late [SOP-LD_late_delivery.pdf p.1].",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "How many vacation days do NorthStar employees get?",
+    "expected_source": null,
+    "must_include": [],
+    "retrieved": [
+      "SOP-RF_refund.pdf",
+      "SOP-RF_refund.pdf",
+      "SOP-RA_reassignment.pdf",
+      "SOP-SC_safety_check.pdf"
+    ],
+    "answer": "I don't know based on these documents.",
+    "retrieval_pass": true,
+    "answer_pass": true
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected_source": null,
+    "must_include": [],
+    "retrieved": [
+      "SOP-SC_safety_check.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-CU_customer_update.pdf",
+      "SOP-CU_customer_update.pdf"
+    ],
+    "answer": "I don't know based on these documents.",
+    "retrieval_pass": true,
+    "answer_pass": true
+  }
+]
