@@ -13,6 +13,29 @@ question ──embed──▶ vector ──search (closest 4 pieces)────
                Claude: "answer ONLY from these pieces, cite them" ──▶ answer + sources
 ```
 
+## Results
+
+![NorthStar SOP Assistant answering a multi-step dispatch question with citations](assets/demo.jpg)
+
+- **Eval: 12/12.** 10 questions whose answers are in the SOPs: search found the right PDF every
+  time and every answer contained the key fact with a citation. 2 trick questions ("vacation
+  days", "capital of France"): both correctly answered "I don't know".
+- **Multi-step question (screenshot above).** For a 3-hour-late Gold job, it combined rules from
+  two SOPs and worked out on its own that 3 hours is past the 2-hour Gold deadline, so the job is
+  in SLA breach and goes to the shift manager.
+
+## What I learned
+
+- **Search distance can't spot off-topic questions.** "How many vacation days do employees get?"
+  scored 0.57 against the refund SOP, as close as a real refund question. A distance cutoff would
+  have let it through; the "answer only from the excerpts" instruction is what stopped a made-up
+  answer.
+- **Questions that span several topics are where retrieval falls short.** For the Gold question,
+  none of the 6 retrieved pieces came from the Refunds SOP, so the answer missed the 25% service
+  credit. Next step: split the question into sub-questions and search for each.
+- **A bug the 12 simple questions didn't catch.** Harder questions were cut off mid-sentence
+  because the answer length limit (400 tokens) was too low. Raised to 1,500.
+
 ## Run it (Mac)
 
 ```bash

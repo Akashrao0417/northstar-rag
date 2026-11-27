@@ -36,7 +36,7 @@ def answer(question, k=TOP_K, collection=None, client=None):
     client = client or Anthropic()  # picks up ANTHROPIC_API_KEY automatically
     response = client.messages.create(
         model=MODEL,
-        max_tokens=400,
+        max_tokens=1500,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": build_prompt(question, hits)}],
     )
